@@ -1,0 +1,10 @@
+2026-04-21 11:43:07,467 - INFO - Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-04-21 11:43:07,468 - ERROR - Error placing order: API Secret required for private endpoints
+2026-04-21 11:47:41,527 - INFO - Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-04-21 11:47:42,010 - INFO - Response: {}
+2026-04-21 11:48:16,451 - INFO - Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 100000.0, 'timeInForce': 'GTC'}
+2026-04-21 11:48:16,893 - INFO - Response: {}
+2026-04-21 11:49:09,281 - INFO - Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 100000.0, 'timeInForce': 'GTC'}
+2026-04-21 11:49:09,849 - INFO - Response: {}
+2026-04-21 11:51:38,167 - INFO - Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-04-21 11:51:38,668 - INFO - Response: {}
